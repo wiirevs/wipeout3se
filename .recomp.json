@@ -1,0 +1,22 @@
+{
+  "game": "Wipeout 3: Special Edition",
+  "wikidata": "Q839768",
+  "original": [
+    {
+      "region": "Europe",
+      "revision": "SCES-02845 (Redump: WipEout 3 - Special Edition (Europe) (En,Fr,De,Es,It))"
+    }
+  ],
+  "system": "PlayStation",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Wii"],
+  "toolchain": "WiiRevs",
+  "project": "Wipeout 3: Special Edition for Wii",
+  "approach": "The PlayStation's MIPS R3000 program statically recompiled to C, with PsyQ library calls handled natively; the GPU's ordering tables drawn through a GX renderer with sub-pixel precision and dynamic lighting, the SPU, XA audio, CD audio and MDEC movies in C; a 60 fps patch applied as the disc is read",
+  "notes": "Runs natively on a real Wii, launched with the Homebrew Channel. One or two players (split screen); sideways Wii Remote with tilt steering, Nunchuk, Classic Controller and GameCube controller; 60 fps; optional 16:9 widescreen, rumble and memory card saves.",
+  "tags": ["psygnosis", "racing", "wii"],
+  "maintainers": [{ "name": "WiiRevs", "link": "https://wiirevs.com" }],
+  "links": [{ "label": "WiiRevs", "url": "https://wiirevs.com" }],
+  "launchers": [{ "path": "wipeout3se.zip", "in": "release", "format": "zip" }]
+}
