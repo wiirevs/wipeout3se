@@ -35,6 +35,10 @@ Memory card saves are kept in the game's folder.
 
 The game runs at 60 frames a second with a patch applied as the disc is read, so use your original, unmodified disc image. The 60 fps patch is [hueponik's wip3out patches](https://codeberg.org/hueponik/wip3out-patches).
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
